@@ -1,12 +1,7 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - kimmypracha
 
 github_repos:
-  - alshedivat/al-folio
-  - twbs/bootstrap
-  - jekyll/jekyll
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - jpswalsh/academicons
-  - mathjax/MathJax
+  - kimmypracha/BrewDesk
+  - kimmypracha/movie-genre-classification
+  - kimmypracha/Pokemon_pygame
