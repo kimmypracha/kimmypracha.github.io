@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Pokemon Pygame
-description: a project with a background image
+title: Figurative Text Classification
+description: Fine-tuning LM for figurative text classification task.
 img: assets/img/12.jpg
 importance: 1
-category: work
+category: Machine Learning
 ---
 
 Every project has a beautiful feature showcase page.
