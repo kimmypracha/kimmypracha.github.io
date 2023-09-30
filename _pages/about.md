@@ -6,11 +6,9 @@ subtitle: Undergraduate student @ UMass Amherst
 
 profile:
   align: right
-  image: profile_image.JPG
+  image: IMG_8138.jpg
   image_circular: false # crops the image to make it circular
-  address: >
-    <p>UMass Amherst</p>
-    <p>Amherst, MA 01002</p>
+  address:
 
 news: true # includes a list of news items
 latest_posts: true # includes a list of the newest posts
