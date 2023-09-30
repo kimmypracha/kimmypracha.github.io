@@ -10,7 +10,7 @@
   - firstname: ["Nathan", "N."]
     url: https://en.wikipedia.org/wiki/Nathan_Rosen
 
-"Bach": 
+"Bach":
   - firstname: ["Johann Sebastian", "J. S."]
     url: https://en.wikipedia.org/wiki/Johann_Sebastian_Bach
 
@@ -30,5 +30,33 @@
     url: https://en.wikipedia.org/wiki/Hendrik_Lorentz
 
 "Planck":
-  - firstname: ["Max"]
+  - firstname: ["Max", "Max"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Samarinas":
+  - firstname: ["Chris", "Christos"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Zeng":
+  - firstname: ["Hansi"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Lekhwani":
+  - firstname: ["Rohan"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Nijasure":
+  - firstname: ["Atharva"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Huang":
+  - firstname: ["Sung Ming"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Mysore":
+  - firstname: ["Sheshera"]
+    url: https://en.wikipedia.org/wiki/Max_Planck
+
+"Zamani":
+  - firstname: ["Hamed"]
     url: https://en.wikipedia.org/wiki/Max_Planck
