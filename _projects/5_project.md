@@ -2,9 +2,9 @@
 layout: page
 title: One Piece Episode Dataset
 description: Collected One Piece episode and info with explorative data analysis.
-img: assets/img/1.jpg
+img: assets/img/onepiece.jpg
 importance: 3
-category: Dataset
+category: fun
 ---
 
 Every project has a beautiful feature showcase page.

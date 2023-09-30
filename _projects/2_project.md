@@ -2,9 +2,9 @@
 layout: page
 title: Marunabot
 description: Conversation chatbot for recipe & DIY Task
-img: assets/img/3.jpg
+img: assets/img/marunabot.png
 importance: 2
-category: Machine Learning
+category: work
 ---
 
 Every project has a beautiful feature showcase page.

@@ -2,10 +2,10 @@
 layout: page
 title: MTG Card Generator
 description: Generate Magic the gathering card with fine-tuned LLM and fine-tuned LoRA for stable diffustion.
-img: assets/img/7.jpg
+img: assets/img/MTGCardGenerator.png
 redirect: https://unsplash.com
 importance: 3
-category: Machine Learning
+category: work
 ---
 
 Every project has a beautiful feature showcase page.

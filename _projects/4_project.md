@@ -2,9 +2,9 @@
 layout: page
 title: Waffle Bucket
 description: Image bucket with Image Search by description feature
-img:
+img: assets/img/WaffleBucket.png
 importance: 3
-category: Web application
+category: fun
 ---
 
 Every project has a beautiful feature showcase page.

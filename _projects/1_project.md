@@ -2,9 +2,9 @@
 layout: page
 title: Figurative Text Classification
 description: Fine-tuning LM for figurative text classification task.
-img: assets/img/12.jpg
+img: assets/img/figurative-language.png
 importance: 1
-category: Machine Learning
+category: work
 ---
 
 Every project has a beautiful feature showcase page.
