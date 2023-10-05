@@ -3,6 +3,7 @@ layout: page
 title: Figurative Text Classification
 description: Fine-tuning LM for figurative text classification task.
 img: assets/img/figurative-language.png
+redirect: https://docs.google.com/presentation/d/1y2XeOV_ymgjpOrF0Y5Yb1N_lyBOSobDdX1-lwhERrbc/edit?usp=sharing
 importance: 1
 category: work
 ---

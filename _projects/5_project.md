@@ -3,6 +3,7 @@ layout: page
 title: One Piece Episode Dataset
 description: Collected One Piece episode and info with explorative data analysis.
 img: assets/img/onepiece.jpg
+redirect: https://www.kaggle.com/datasets/kimmypracha/one-piece-episode-and-production-info
 importance: 3
 category: fun
 ---

@@ -3,7 +3,7 @@ layout: page
 title: MTG Card Generator
 description: Generate Magic the gathering card with fine-tuned LLM and fine-tuned LoRA for stable diffustion.
 img: assets/img/MTGCardGenerator.png
-redirect: https://unsplash.com
+redirect: https://docs.google.com/presentation/d/1sGQq5GgSabwIQv_WAqiDM-OGVg1vQTxq0u9PvZPl7vg/edit?usp=sharing
 importance: 3
 category: work
 ---

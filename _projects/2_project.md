@@ -3,6 +3,7 @@ layout: page
 title: Marunabot
 description: Conversation chatbot for recipe & DIY Task
 img: assets/img/marunabot.png
+redirect: https://youtu.be/4MNI-puv_eE
 importance: 2
 category: work
 ---

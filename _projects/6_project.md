@@ -3,6 +3,7 @@ layout: page
 title: Vehicle Routing Problem with Genetic Algorithm
 description: Try to approximate the vehicle routing problem solution using genetic algorithm on heuristic score.
 img: assets/img/GeneticVRP.png
+redirect: https://docs.google.com/presentation/d/1BqDn4rFDz9jPdjrAX8699xoBWyDbSKden7gSTZDj3oI/edit?usp=sharing
 importance: 4
 category: fun
 ---
