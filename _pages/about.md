@@ -19,11 +19,11 @@ Hi! I'm Pracha Promthaw, a MS Student in Computer Science at UC San Diego. Curre
 
 Previously, I completed by Bachelor's Degree at UMass Amherst, where I collaborated with [Chris Samarinas](https://algoprog.com) as a PhD mentor, and was advised by [Professor Hamed Zamani](https://groups.cs.umass.edu/zamani/).
 
-I believe in the future of AI as a collaborative tool, instead of human replacement. My research interest center on building robust, practical tools for **Human-AI collaboration**, with a focus on **Human-AI aligment**, **reasoning in large language models (LLMs)**, and **evaluation methods**.
+I see the future of AI as a partner to humans, not a replacement. My research explores ways to build reliable, practical tools for **Human-AI collaboration**, focusing on **Human-AI alignment**, **LLM reasoning**, and **evaluation methods**. I'm especially interested in applications as AI Agents, particularly in educational domain and broader societal impact.
 
 **Fun fact:**
 
-- Outside of research, I enjoy drawing, singing, reading, and learning new languages. Right now, I'm studying both Japanese and French. (I'll be sharing my drawing gallery on this site soon.)
+- Outside of research, I enjoy drawing, singing, reading, and cooking ([Here is my cooking diary](https://www.instagram.com/yumyum.kimmie/)). Right now, I'm studying both Japanese and French. (I'll be sharing my drawing gallery on this site soon.)
 - At UMass Amherst, I performed in the **Fringe Festival** musical _Fly By Night_, playing the character **Crable**, one of my proudest performance on stage!
 
 **Extracurricular Club:**
