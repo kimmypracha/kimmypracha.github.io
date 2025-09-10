@@ -16,14 +16,19 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi! My name is Pracha Promthaw. I am a senior year undergraduate student in Computer Science major at UMass Amherst. I've experience in competitive programming for 6 years but currently I'm interested in information retrieval and natural language processing. Specifically, I would like to learn more about how we could improve the conversational system robustness and efficiency in term of memory and computation. I'm currently doing independent study about conversational system in specific domain with [Atharva Nijasure](https://www.linkedin.com/in/atharva-nijasure-840a6014b) and [Chris Samarinas](https://algoprog.com) as a PhD mentor, advised by [Professor Hamed Zamani](https://groups.cs.umass.edu/zamani/).
+Hi! I'm Pracha Promthaw, a MS Student in Computer Science at UC San Diego. Currently I'm fortunate to be working on research projects with Professor [Julian McAuley] and Professor [Jingbo Shang], under the mentorship of [Tianyang Liu] and [Zihan Wang].
+
+Previously, I completed by Bachelor's Degree at UMass Amherst, where I collaborated with [Chris Samarinas](https://algoprog.com) as a PhD mentor, and was advised by [Professor Hamed Zamani](https://groups.cs.umass.edu/zamani/).
+
+I believe in the future of AI as a collaborative tool, instead of human replacement. My research interest center on building robust, practical tools for **Human-AI collaboration**, with a focus on **Human-AI aligment**, **reasoning in large language models (LLMs)**, and **evaluation methods**.
 
 **Fun fact:**
 
-My hobbies are readings, working out, watching movies,and playing piano. I also love learning new languages, currently I can speak Thai (Native), English (Fluent), Japanese (Beginner), and French (Beginner).
+- Outside of research, I enjoy drawing, singing, reading, and learning new languages. Right now, I'm studying both Japanese and French. (I'll be sharing my drawing gallery on this site soon.)
+- At UMass Amherst, I performed in the **Fringe Festival** musical _Fly By Night_, playing the character **Crable**, one of my proudest performance on stage!
 
 **Extracurricular Club:**
 
 - Thai Student Association (Senior Advisor)
 - UMass Machine Learning Club (Event Coordinator)
-- Film Production Club (General Body Member)
+- CS ForEach (Curriculum Team )
