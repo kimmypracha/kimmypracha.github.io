@@ -10,13 +10,13 @@
   --global-code-bg-color: rgba(181, 9, 172, 0.05);
   --global-text-color: #000000;
   --global-text-color-light: #828282;
-  --global-theme-color: #B71C1C;
-  --global-hover-color: #FF3636;
+  --global-theme-color: #0076df;
+  --global-hover-color: #2698BA;
   --global-footer-bg-color: #1C1C1D;
   --global-footer-text-color: #e8e8e8;
   --global-footer-link-color: #ffffff;
   --global-distill-app-color: #828282;
-  --global-divider-color: rgba(0,0,0,.1);
+  --global-divider-color: rgba(0, 0, 0, 0.1);
   --global-card-bg-color: #ffffff;
 }
 :root .fa-sun {
@@ -39,8 +39,8 @@ html[data-theme=dark] {
   --global-code-bg-color: #2c3237;
   --global-text-color: #e8e8e8;
   --global-text-color-light: #e8e8e8;
-  --global-theme-color: #0076df;
-  --global-hover-color: #2698BA;
+  --global-theme-color: #F29105;
+  --global-hover-color: #efcc00;
   --global-footer-bg-color: #e8e8e8;
   --global-footer-text-color: #1C1C1D;
   --global-footer-link-color: #000000;
