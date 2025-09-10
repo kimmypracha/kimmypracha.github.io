@@ -2,8 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Undergraduate student @ UMass Amherst
-
+subtitle: MS CSE Student @ UCSD
 profile:
   align: right
   image: IMG_8138.jpg
@@ -16,7 +15,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi! I'm Pracha Promthaw, a MS Student in Computer Science at UC San Diego. Currently I'm fortunate to be working on research projects with Professor [Julian McAuley] and Professor [Jingbo Shang], under the mentorship of [Tianyang Liu] and [Zihan Wang].
+Hi! I'm Pracha Promthaw, a MS Student in Computer Science at UC San Diego. Currently I'm fortunate to be working on research projects with Professor [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) and Professor [Jingbo Shang](https://shangjingbo1226.github.io), under the mentorship of [Tianyang Liu](https://leoii22.com) and [Zihan Wang](https://zihanwangki.github.io).
 
 Previously, I completed by Bachelor's Degree at UMass Amherst, where I collaborated with [Chris Samarinas](https://algoprog.com) as a PhD mentor, and was advised by [Professor Hamed Zamani](https://groups.cs.umass.edu/zamani/).
 
