@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://kimmmypracha.github.io//sitemap.xml
+Sitemap: https://kimmypracha.github.io//sitemap.xml
