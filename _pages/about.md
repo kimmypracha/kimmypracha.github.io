@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: MS CSE Student @ UCSD
+subtitle: Researcher @ UC San Diego · Tech & Product Lead @ Curico
 profile:
   align: right
   image: IMG_8138.jpg
@@ -15,11 +15,15 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hi! I'm Pracha Promthaw, a MS Student in Computer Science at UC San Diego. Currently I'm fortunate to be working on research projects with Professor [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) and Professor [Jingbo Shang](https://shangjingbo1226.github.io), under the mentorship of [Tianyang Liu](https://leoii22.com) and [Zihan Wang](https://zihanwangki.github.io).
+Hi! I'm Pracha (Kim) Promthaw. I'm a researcher at UC San Diego working with Prof. [Soohyun Nam Liao](https://datascience.ucsd.edu/people/soohyun-nam-liao/), and the Tech & Product Lead at [Curico](https://curico.ai), a nonprofit startup creating hands-on learning activities for children and families in Thailand. **I am applying to PhD programs for Fall 2027.**
 
-Previously, I completed by Bachelor's Degree at UMass Amherst, where I collaborated with [Chris Samarinas](https://algoprog.com) as a PhD mentor, and was advised by [Professor Hamed Zamani](https://groups.cs.umass.edu/zamani/).
+My research sits at the intersection of **human-computer interaction** and **natural language processing**. I study how to build and evaluate AI that strengthens people's thinking, curiosity, and creativity rather than replacing them. I'm especially interested in:
 
-I see the future of AI as a partner to humans, not a replacement. My research explores ways to build reliable, practical tools for **Human-AI collaboration**, focusing on **Human-AI alignment**, **LLM reasoning**, and **evaluation methods**. I'm especially interested in applications as AI Agents, particularly in educational domain and broader societal impact.
+- **Human-AI collaboration**: how people and AI should share work, for example instructors and AI giving students feedback together.
+- **LLM evaluation and alignment with human judgment**: building benchmarks and LLM-as-judge methods that reflect what people actually value.
+- **AI for learning**: designing AI learning tools that support, not replace, the interaction between learners, teachers, and parents.
+
+Previously, I received my M.S. in Computer Science from UC San Diego, where I worked with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) and [Tianyang Liu](https://leoii22.com) on LLM evaluation and contributed to [CocoaBench](https://arxiv.org/abs/2604.11201) (COLM 2026). Before that, I received my B.S. from UMass Amherst, where I was advised by Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/) and mentored by [Chris Samarinas](https://algoprog.com) on MarunaBot, a semifinalist in the Alexa Prize TaskBot Challenge 2.
 
 **Fun fact:**
 
