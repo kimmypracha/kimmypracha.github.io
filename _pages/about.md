@@ -17,13 +17,12 @@ social: true # includes social icons at the bottom of the page
 
 Hi! I'm Pracha (Kim) Promthaw. I'm a researcher at UC San Diego working with Prof. [Soohyun Nam Liao](https://datascience.ucsd.edu/people/soohyun-nam-liao/), and the Tech & Product Lead at [Curico](https://curico.ai), a nonprofit startup creating hands-on learning activities for children and families in Thailand. **I am applying to PhD programs for Fall 2027.**
 
-My research is in **human–AI interaction** and **AI for learning**. I study and design AI that supports people's own thinking, agency, and human connection rather than replacing them:
+I received my M.S. in Computer Science from UC San Diego, where I worked with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/), and my B.S. from UMass Amherst, where I worked with Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/).
 
-- **How AI changes learning**: how people learn and seek help with AI, and for whom it helps or hurts, such as our survey of 396 computing students on when they turn to AI versus their instructors.
-- **AI that keeps learners thinking**: tutors that scaffold planning, reasoning, and reflection instead of giving answers, like the AI tutor agents I built for [CompassX](/projects/8_compassx/) and Curico's AI learning partner for children and families.
-- **Evaluating AI for people**: benchmarks and LLM-as-judge methods that check whether AI output actually serves people, from [CocoaBench](https://arxiv.org/abs/2604.11201) (COLM 2026) to AI-generated learning activities.
+My research is in **human–AI interaction** and **AI for learning**. **I want to design AI that strengthens people's own thinking, agency, and human connection, rather than replacing them.** I'm especially interested in:
 
-I received my M.S. in Computer Science from UC San Diego, working with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/), and my B.S. from UMass Amherst, working with Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/) on MarunaBot, a semifinalist in the Alexa Prize TaskBot Challenge 2.
+1. How does AI change the way people learn and seek help, and for whom does it help or hurt?
+2. How can we design AI support that keeps learners reasoning and in control of their own learning?
 
 **Fun fact:**
 
