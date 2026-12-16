@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Researcher @ UC San Diego · Tech & Product Lead @ Curico
+subtitle: Graduate Researcher @ UC San Diego · Tech & Product Lead @ Curico
 profile:
   align: right
   image: IMG_8138.jpg
@@ -17,13 +17,13 @@ social: true # includes social icons at the bottom of the page
 
 Hi! I'm Pracha (Kim) Promthaw. I'm a researcher at UC San Diego working with Prof. [Soohyun Nam Liao](https://datascience.ucsd.edu/people/soohyun-nam-liao/), and the Tech & Product Lead at [Curico](https://curico.ai), a nonprofit startup creating hands-on learning activities for children and families in Thailand. **I am applying to PhD programs for Fall 2027.**
 
-My research sits at the intersection of **human-computer interaction** and **natural language processing**. I study how to build and evaluate AI that strengthens people's thinking, curiosity, and creativity rather than replacing them. I'm especially interested in:
+My research is in **human–AI interaction** and **AI for learning**. I study and design AI that supports people's own thinking, agency, and human connection rather than replacing them:
 
-- **Human-AI collaboration**: how people and AI should share work, for example instructors and AI giving students feedback together.
-- **LLM evaluation and alignment with human judgment**: building benchmarks and LLM-as-judge methods that reflect what people actually value.
-- **AI for learning**: designing AI learning tools that support, not replace, the interaction between learners, teachers, and parents.
+- **How AI changes learning**: how people learn and seek help with AI, and for whom it helps or hurts, such as our survey of 396 computing students on when they turn to AI versus their instructors.
+- **AI that keeps learners thinking**: tutors that scaffold planning, reasoning, and reflection instead of giving answers, like the AI tutor agents I built for [CompassX](/projects/8_compassx/) and Curico's AI learning partner for children and families.
+- **Evaluating AI for people**: benchmarks and LLM-as-judge methods that check whether AI output actually serves people, from [CocoaBench](https://arxiv.org/abs/2604.11201) (COLM 2026) to AI-generated learning activities.
 
-Previously, I received my M.S. in Computer Science from UC San Diego, where I worked with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) and [Tianyang Liu](https://leoii22.com) on LLM evaluation and contributed to [CocoaBench](https://arxiv.org/abs/2604.11201) (COLM 2026). Before that, I received my B.S. from UMass Amherst, where I was advised by Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/) and mentored by [Chris Samarinas](https://algoprog.com) on MarunaBot, a semifinalist in the Alexa Prize TaskBot Challenge 2.
+I received my M.S. in Computer Science from UC San Diego, working with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/), and my B.S. from UMass Amherst, working with Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/) on MarunaBot, a semifinalist in the Alexa Prize TaskBot Challenge 2.
 
 **Fun fact:**
 
