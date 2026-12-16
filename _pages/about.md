@@ -19,7 +19,7 @@ Hi! I'm Pracha (Kim) Promthaw. I'm a researcher at UC San Diego working with Pro
 
 I received my M.S. in Computer Science from UC San Diego, where I worked with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/), and my B.S. from UMass Amherst, where I worked with Prof. [Hamed Zamani](https://groups.cs.umass.edu/zamani/).
 
-My research is in **human–AI interaction** and **AI for learning**. **I want to design AI that strengthens people's own thinking, agency, and human connection, rather than replacing them.** I'm especially interested in:
+My research is in **human–AI interaction** and **AI for learning**. I want to design AI that strengthens people's own thinking, agency, and human connection, rather than replacing them. I'm especially interested in:
 
 1. How does AI change the way people learn and seek help, and for whom does it help or hurt?
 2. How can we design AI support that keeps learners reasoning and in control of their own learning?
