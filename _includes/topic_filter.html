@@ -1,0 +1,8 @@
+<!-- Filter buttons. Shows items whose data-topics contain the picked topic. Hidden until topic_filter.js runs. -->
+<div class="topic-filter" role="group" aria-label="Filter by topic" hidden>
+  <button type="button" data-filter="all" aria-pressed="true">Everything</button>
+  {%- for topic in page.topics %}
+  <button type="button" data-filter="{{ topic.id }}" aria-pressed="false">{{ topic.label }}</button>
+  {%- endfor %}
+</div>
+<p class="topic-count" role="status" data-one="{{ include.one }}" data-many="{{ include.many }}"></p>

@@ -2,62 +2,24 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A collection of my projects.
+description: I design AI that strengthens people’s own thinking. Pick a topic to see the matching projects.
 nav: true
-nav_order: 2
-display_categories: [work, fun]
-horizontal: false
+nav_order: 1
+# Filter buttons. A project appears under a topic when its front matter lists that id in `topics`.
+topics:
+  - { id: learn, label: AI for learning }
+  - { id: agents, label: Agents }
+  - { id: lang, label: NLP }
+  - { id: vision, label: Computer vision }
+  - { id: data, label: Data and algorithms }
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{%- if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {%- for category in page.display_categories %}
-  <h2 class="category">{{ category }}</h2>
-  {%- assign categorized_projects = site.projects | where: "category", category -%}
-  {%- assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal -%}
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-  {% endfor %}
+<!-- _pages/projects.md -->
+{% assign sorted_projects = site.projects | sort: "importance" %}
 
-{%- else -%}
-
-<!-- Display projects without categories -->
-
-{%- assign sorted_projects = site.projects | sort: "importance" -%}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal -%}
-
-  <div class="container">
-    <div class="row row-cols-2">
-    {%- for project in sorted_projects -%}
-      {% include projects_horizontal.html %}
-    {%- endfor %}
-    </div>
-  </div>
-  {%- else -%}
-  <div class="grid">
-    {%- for project in sorted_projects -%}
-      {% include projects.html %}
-    {%- endfor %}
-  </div>
-  {%- endif -%}
-{%- endif -%}
+<div class="work" data-filterable>
+{% include topic_filter.html one="project" many="projects" %}
+<div class="work-grid">
+{%- for project in sorted_projects -%}{% include projects.html %}{%- endfor -%}
+</div>
 </div>

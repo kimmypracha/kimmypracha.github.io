@@ -1,0 +1,51 @@
+---
+---
+<!-- _layouts/paper.html: one entry on the publications page -->
+<article class="paper" id="{{ entry.key }}" data-topics="{{ entry.topics }}">
+  <div class="paper-text">
+    <h2>{{ entry.title }}</h2>
+    <p class="paper-venue">{{ entry.booktitle | default: entry.archiveprefix | default: entry.journal }}, {{ entry.year }}</p>
+    <p class="paper-authors">
+      {%- comment -%} Lists of more than 10 show the first 6, the site owner and the last; "…" marks the gaps. {%- endcomment -%}
+      {%- assign gap = false -%}
+      {%- for author in entry.author_array -%}
+        {%- assign is_me = false -%}
+        {%- if site.scholar.last_name contains author.last %}{% assign is_me = true %}{% endif -%}
+        {%- if entry.author_array.size <= 10 or forloop.index <= 6 or is_me or forloop.last -%}
+          {%- unless forloop.first %}, {% endunless -%}
+          {%- if gap %}…, {% endif -%}
+          {%- assign gap = false -%}
+          {%- capture name %}{{ author.first }} {{ author.last }}{% endcapture -%}
+          {%- if is_me %}<strong>{{ name | strip }}</strong>{% else %}{{ name | strip }}{% endif -%}
+        {%- else -%}
+          {%- assign gap = true -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </p>
+    {%- if entry.summary %}
+    <p>{{ entry.summary }}</p>
+    {%- endif %}
+    {%- if entry.role %}
+    <p class="work-role">{{ entry.role }}</p>
+    {%- endif %}
+    {%- if entry.abstract %}
+    <details><summary>Abstract</summary><p>{{ entry.abstract }}</p></details>
+    {%- endif %}
+    <div class="work-links">
+      {%- if entry.arxiv %}
+      <a href="https://arxiv.org/abs/{{ entry.arxiv }}">Read on arXiv</a>
+      {%- endif %}
+      {%- if entry.pdf %}
+      <a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}">Read the PDF</a>
+      {%- endif %}
+      {%- if entry.code %}
+      <a href="{{ entry.code }}">View code</a>
+      {%- endif %}
+      <button type="button" data-copy-bibtex>Copy BibTeX</button>
+      <template><pre>{{ entry.bibtex | hideCustomBibtex | xml_escape }}</pre></template>
+    </div>
+  </div>
+  {%- if entry.preview %}
+  <img class="work-image work-image-contain" src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="Figure from the paper" data-zoomable>
+  {%- endif %}
+</article>
