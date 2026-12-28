@@ -14,33 +14,27 @@
   url       = {https://arxiv.org/abs/2604.11201},
   arxiv     = {2604.11201},
   code      = {https://github.com/cocoabench/cocoa-agent},
+  preview   = {cocoabench.jpg},
+  topics    = {agents},
+  summary   = {A benchmark of long-horizon tasks for unified digital agents that combine vision, search and coding.},
+  role      = {I designed tasks on diagram debugging and map-based trip planning.},
   selected  = {true},
 }
 
 @inproceedings{Amazon.UMass2023,
   abbr      = {Amazon},
   author    = {Chris Samarinas and Pracha Promthaw and Rohan Lekhwani and Sheshera Mysore and Sung Ming Huang and Atharva Nijasure and Hansi Zeng and Hamed Zamani },
-  title     = {MarunaBot V2: Towards End-to-End Multi-Modal Task-Oriented Dialogue Systems},
+  title     = {Multi-Modal Augmentation for Large Language Models with Applications to Task-Oriented Dialogues},
   year      = {2023},
-  url       = {https://algoprog.com/files/alexa-prize-2022.pdf},
   booktitle = {Alexa Prize TaskBot Challenge Proceedings},
   selected  = {true},
   publisher = {Amazon},
   journal   = {Amazon},
   pdf       = {maruna-latest-paper.pdf},
-  abstract  = {We introduce MarunaBot V2, an advanced Task-Oriented Dialogue System (TODS)
-               primarily aimed at aiding users in cooking and Do-It-Yourself tasks. We utilized
-               large language models (LLMs) for data generation and inference, and implemented
-               hybrid methods for intent classification, retrieval, and question answering, striking
-               a balance between efficiency and performance. A key feature of our system is
-               its multi-modal capabilities. We have incorporated a multi-modal enrichment
-               technique that uses a fine-tuned CLIP model to supplement recipe instructions with
-               pertinent images, a custom Diffusion model for image enhancement and generation,
-               and a method for multi-modal option matching. A unique aspect of our system is
-               its user-centric development approach, facilitated by a custom tool for tracking user
-               interactions and swiftly integrating feedback. Finally, we showcase the promising
-               results of our end-to-end retrieval-augmented LLM taskbot, MarunaChef, and set a
-               promising precedent for future task-oriented dialogue systems.}
+  abstract  = {We introduce MarunaBot V2, an advanced Task-Oriented Dialogue System (TODS) primarily aimed at aiding users in cooking and Do-It-Yourself tasks. We utilized large language models (LLMs) for data generation and inference, and implemented hybrid methods for intent classification, retrieval, and question answering, striking a balance between efficiency and performance. A key feature of our system is its multi-modal capabilities. We have incorporated a multi-modal enrichment technique that uses a fine-tuned CLIP model to supplement recipe instructions with pertinent images, a custom Diffusion model for image enhancement and generation, and a method for multi-modal option matching. A unique aspect of our system is its user-centric development approach, facilitated by a custom tool for tracking user interactions and swiftly integrating feedback.},
+  preview   = {marunabot_arch.png},
+  topics    = {lang},
+  summary   = {MarunaBot V2, a multi-modal dialogue system that helps people through cooking and DIY tasks.}
 }
 
 @misc{samarinas2024simulatingtaskorienteddialoguesstate,
@@ -53,4 +47,10 @@
       archivePrefix={arXiv},
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2404.14772}, 
+      arxiv={2404.14772},
+      code={https://github.com/algoprog/SynTOD},
+      preview={syntod.jpg},
+      topics={lang},
+      summary={SynTOD generates training conversations for task-oriented assistants by walking a state transition graph, without crowdsourcing.},
+      role={Equal-contribution author.},
 }

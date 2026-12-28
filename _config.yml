@@ -54,7 +54,7 @@ navbar_fixed: true
 footer_fixed: true
 
 # Dimensions
-max_width: 800px
+max_width: 1086px
 
 # TODO: add layout settings (single page vs. multi-page)
 
@@ -121,9 +121,9 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: "Pracha's blog" # blog_name will be displayed in your blog page
-blog_nav_title: # your blog must have a title for it to be displayed in the nav bar
-blog_description: My ramble about everything I learned
+blog_name: Writing # blog_name will be displayed in your blog page
+blog_nav_title: Writing # your blog must have a title for it to be displayed in the nav bar
+blog_description: My ramble about everything I learned.
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -260,7 +260,7 @@ jekyll-archives:
     tag: "/blog/tag/:name/"
     category: "/blog/category/:name/"
 
-display_tags: ["formatting", "images", "links", "math", "code"] # this tags will be dispalyed on the front page of your blog
+display_tags: [] # this tags will be dispalyed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
@@ -289,6 +289,8 @@ scholar:
   details_link: Details
 
   query: "@*"
+  sort_by: year
+  order: descending
 
 badges: # Display different badges for your publications
   altmetric_badge: true # Altmetric badge (https://www.altmetric.com/products/altmetric-badges/)
@@ -312,6 +314,9 @@ filtered_bibtex_keywords:
     website,
     preview,
     altmetric,
+    topics,
+    summary,
+    role,
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)

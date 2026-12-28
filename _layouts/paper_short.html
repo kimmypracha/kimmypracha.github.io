@@ -1,0 +1,7 @@
+---
+---
+<!-- _layouts/paper_short.html: one entry in the homepage's selected publications -->
+<div class="paper-short">
+  <h3><a href="{{ '/publications/' | relative_url }}#{{ entry.key }}">{{ entry.title }}</a></h3>
+  <p>{{ entry.booktitle | default: entry.archiveprefix | default: entry.journal }}, {{ entry.year }}{% if entry.role contains "author" %}. {{ entry.role }}{% endif %}</p>
+</div>
