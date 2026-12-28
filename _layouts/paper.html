@@ -6,12 +6,19 @@
     <h2>{{ entry.title }}</h2>
     <p class="paper-venue">{{ entry.booktitle | default: entry.archiveprefix | default: entry.journal }}, {{ entry.year }}</p>
     <p class="paper-authors">
+      {%- comment -%} Lists of more than 10 show the first 6, the site owner and the last; "…" marks the gaps. {%- endcomment -%}
+      {%- assign gap = false -%}
       {%- for author in entry.author_array -%}
-        {%- unless forloop.first %}, {% endunless -%}
-        {%- if site.scholar.last_name contains author.last -%}
-          <strong>{{ author.first }} {{ author.last }}</strong>
+        {%- assign is_me = false -%}
+        {%- if site.scholar.last_name contains author.last %}{% assign is_me = true %}{% endif -%}
+        {%- if entry.author_array.size <= 10 or forloop.index <= 6 or is_me or forloop.last -%}
+          {%- unless forloop.first %}, {% endunless -%}
+          {%- if gap %}…, {% endif -%}
+          {%- assign gap = false -%}
+          {%- capture name %}{{ author.first }} {{ author.last }}{% endcapture -%}
+          {%- if is_me %}<strong>{{ name | strip }}</strong>{% else %}{{ name | strip }}{% endif -%}
         {%- else -%}
-          {{ author.first }} {{ author.last }}
+          {%- assign gap = true -%}
         {%- endif -%}
       {%- endfor -%}
     </p>
